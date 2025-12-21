@@ -7,6 +7,11 @@ Summary:      Routing Daemon for Use Over Amateur Radio Links
 Source0:      http://rspf.sourceforge.net/rspf/rspfd-%{version}.tar.gz
 URL:          https://rspf.sourceforge.net/
 
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 %description
 RSPFd is a routing daemon specifically designed to be used over amateur
 radio links.  This implementation adheres as closely as possible to
